@@ -3,221 +3,79 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfólio profissional de Evanilson Carvalho Sousa, analista de suporte técnico e desenvolvedor de sistemas.">
   <title>Evanilson Carvalho Sousa | Portfólio</title>
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
-  <style>
-    body {
-      font-family: 'Segoe UI', Arial, sans-serif;
-      margin: 0;
-      padding: 0;
-      background: linear-gradient(to right, #005f73, #0a9396);
-      color: #fff;
-      line-height: 1.6;
-    }
-    header {
-      text-align: center;
-      padding: 3rem 1rem;
-      background: rgba(0, 18, 25, 0.6);
-      box-shadow: 0 4px 10px rgba(0,0,0,0.3);
-    }
-    header img {
-      width: 160px;
-      height: 160px;
-      object-fit: cover;
-      border-radius: 50%;
-      border: 4px solid #ffffff;
-      transition: transform 0.3s ease;
-    }
-    header img:hover { transform: scale(1.05); }
-    header h1 { margin: 1rem 0 0.5rem; font-size: 2rem; color: #e9d8a6; }
-    nav {
-      background: #001219;
-      display: flex;
-      justify-content: center;
-      flex-wrap: wrap;
-      padding: 1rem;
-      position: sticky;
-      top: 0;
-      z-index: 1000;
-    }
-    nav a {
-      color: #94d2bd;
-      text-decoration: none;
-      margin: 0 1rem;
-      font-weight: bold;
-      transition: color 0.3s ease;
-    }
-    nav a:hover { color: #e9d8a6; }
-    section {
-      padding: 2.5rem 1.5rem;
-      max-width: 1000px;
-      margin: auto;
-      background: rgba(0, 18, 25, 0.4);
-      border-radius: 10px;
-      margin-top: 2rem;
-      box-shadow: 0 4px 12px rgba(0,0,0,0.2);
-    }
-    h2 {
-      border-bottom: 2px solid #94d2bd;
-      padding-bottom: 0.5rem;
-      margin-bottom: 1rem;
-      color: #e9d8a6;
-    }
-    ul { list-style: none; padding: 0; }
-    ul li { margin: 0.5rem 0; display: flex; align-items: center; }
-    ul li i { margin-right: 10px; color: #94d2bd; font-size: 1.2rem; }
-    .social-icons { margin-top: 1rem; }
-    .social-icons a {
-      margin: 0 10px;
-      color: #94d2bd;
-      font-size: 1.8rem;
-      transition: transform 0.3s ease, color 0.3s ease;
-    }
-    .social-icons a:hover { color: #e9d8a6; transform: scale(1.2); }
-    .projetos-grid {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 20px;
-      justify-content: center;
-    }
-    .projeto-card {
-      background: rgba(0,18,25,0.6);
-      padding: 1rem;
-      border-radius: 10px;
-      width: 280px;
-      box-shadow: 0 4px 10px rgba(0,0,0,0.3);
-      transition: transform 0.3s ease;
-    }
-    .projeto-card:hover { transform: translateY(-5px); }
-    .projeto-card h3 { color:#e9d8a6; margin-bottom: 0.5rem; }
-    .projeto-card a {
-      color:#94d2bd;
-      font-weight:bold;
-      text-decoration:none;
-    }
-    .projeto-card a:hover { color:#e9d8a6; }
-    footer {
-      background: #001219;
-      text-align: center;
-      padding: 1rem;
-      font-size: 0.9rem;
-      margin-top: 2rem;
-      color: #94d2bd;
-    }
-  </style>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-
-  <header>
+  <header class="hero">
     <img src="img/Eu.jpeg" alt="Foto de Evanilson Carvalho Sousa">
-    <h1>Evanilson Carvalho Sousa</h1>
-    <p>Analista de Suporte Técnico</p>
-    <p>Desenvolvedor de Sistemas</p>
+    <div>
+      <p class="eyebrow">Analista de Suporte Técnico · Desenvolvedor de Sistemas</p>
+      <h1>Evanilson Carvalho Sousa</h1>
+      <p>Mais de oito anos transformando problemas técnicos em soluções confiáveis.</p>
+      <div class="actions">
+        <a class="button primary" href="#projetos">Ver projetos</a>
+        <a class="button" href="https://www.linkedin.com/in/evanilson-carvalho-79b20ab5" target="_blank" rel="noreferrer">LinkedIn</a>
+      </div>
+    </div>
   </header>
 
-  <nav>
+  <nav aria-label="Navegação principal">
+    <a href="#sobre">Sobre</a>
     <a href="#experiencia">Experiência</a>
-    <a href="#formacao">Formação</a>
-    <a href="#certificacoes">Certificações</a>
     <a href="#competencias">Competências</a>
     <a href="#projetos">Projetos</a>
     <a href="#contato">Contato</a>
   </nav>
 
-  <section id="perfil">
-    <h2>Perfil Profissional</h2>
-    <p>Analista de Suporte Técnico com mais de 8 anos de experiência prestando suporte presencial e remoto para ambientes corporativos. Especialista em administração de Active Directory, manutenção de sistemas operacionais, gestão de riscos em TI e suporte avançado ao usuário.</p>
-    <p>Além da tecnologia, possuo formação em Teologia, o que fortalece minha ética profissional, capacidade de liderança e pensamento analítico. Acredito na importância da excelência no atendimento e na busca por soluções que não apenas resolvam problemas técnicos, mas também contribuam para um ambiente colaborativo e produtivo.</p>
-  </section>
+  <main>
+    <section id="sobre">
+      <p class="eyebrow">Perfil profissional</p>
+      <h2>Suporte técnico com visão de desenvolvimento</h2>
+      <p>Sou pós-graduado em Engenharia de Software e tecnólogo em Análise e Desenvolvimento de Sistemas. Atuo com suporte presencial e remoto, Active Directory, Windows e atendimento ao usuário, além de desenvolver projetos em Java, JavaScript, HTML, CSS e MySQL.</p>
+    </section>
 
-  <section id="experiencia">
-    <h2>Experiência Profissional</h2>
-    <p><strong>* BNP Soluções em TI</strong> | Analista de Suporte Técnico (2021 - Atual)</p>
-    <ul>
-      <li>Prestação de suporte técnico presencial e remoto para usuários finais.</li>
-      <li>Administração e gerenciamento de usuários no Active Directory.</li>
-      <li>Instalação, configuração e manutenção de sistemas operacionais Windows.</li>
-      <li>Resolução de incidentes e otimização de processos para reduzir tempo de resposta a chamados.</li>
-    </ul>
-    <p><strong>* Tech For TI</strong> | Analista de Suporte Técnico (2016 - 2021)</p>
-    <ul>
-      <li>Suporte técnico em ambiente corporativo na Secretaria da Cultura do Estado de São Paulo.</li>
-      <li>Criação e desativação de usuários no Active Directory.</li>
-      <li>Instalação e atualização de softwares, configuração de equipamentos e suporte avançado ao pacote Office.</li>
-    </ul>
-    <p><strong>Grupo Contax</strong> | Atendimento ao Cliente (2010 - 2016)</p>
-    <ul>
-  </section>
-
-  <section id="formacao">
-    <h2>Formação Acadêmica</h2>
-    <!-- conteúdo da formação -->
-	<p>Pós-Graduação em Engenharia de Software | UNINOVE</p>
-    <p>Tecnólogo em Análise e Desenvolvimento de Sistemas | UNINOVE</p>
-    <p>Técnico em Informática | UNINOVE</p>
-  </section>
-
-  <section id="certificacoes">
-    <h2>Certificações e Cursos</h2>
-    <!-- conteúdo das certificações -->
-	<ul>
-      <li><i class="fa-brands fa-microsoft"></i> Microsoft Power BI - Data Science Academy 2023</li>
-      <li><i class="fa-brands fa-java"></i> Java Web Full-Stack e Spring Boot REST API - Jdev Treinamento 2022</li>
-      <li><i class="fa-brands fa-git-alt"></i> Git & GitHub - Curso em Vídeo 2020</li>
-      <li><i class="fa-brands fa-html5"></i> HTML5, CSS3, JavaScript, Bootstrap e AngularJS - Udemy</li>
-      <li><i class="fa-brands fa-linux"></i> Sistemas Operacionais - Brasil Mais TI 2017</li>
-      <li><i class="fa-solid fa-network-wired"></i> Gestão de Riscos em TI - Brasil Mais TI 2017</li>
-    </ul>
-  </section>
-
-  <section id="competencias">
-    <h2>Competências Técnicas</h2>
-    <!-- conteúdo das competências -->
-	<ul>
-      <li><i class="fa-solid fa-user-shield"></i> Administração de Active Directory</li>
-      <li><i class="fa-solid fa-headset"></i> Suporte remoto e presencial</li>
-      <li><i class="fa-brands fa-windows"></i> Windows 10 e 11</li>
-      <li><i class="fa-solid fa-ticket"></i> Gestão de chamados e incidentes</li>
-      <li><i class="fa-solid fa-code"></i> Desenvolvimento e manutenção de sites</li>
-      <li><i class="fa-brands fa-github"></i> GitHub</li>
-    </ul>
-  </section>
-
-  <!-- NOVA SEÇÃO DE PROJETOS -->
-  <section id="projetos">
-    <h2>Projetos em Destaque</h2>
-    <div class="projetos-grid">
-      <div class="projeto-card">
-        <h3>Dashboard Power BI</h3>
-        <p>Painel interativo para análise de dados corporativos.</p>
-        <a href="https://link-do-projeto.com" target="_blank">Ver Projeto</a>
+    <section id="experiencia">
+      <p class="eyebrow">Trajetória</p>
+      <h2>Experiência profissional</h2>
+      <div class="timeline">
+        <article><span>2021 — atual</span><h3>BNP Soluções em TI</h3><p>Suporte presencial e remoto, administração de usuários no Active Directory, manutenção de sistemas Windows e resolução de incidentes.</p></article>
+        <article><span>2016 — 2021</span><h3>Tech For TI</h3><p>Suporte corporativo na Secretaria da Cultura do Estado de São Paulo, gestão de acessos, softwares, equipamentos e pacote Office.</p></article>
+        <article><span>2010 — 2016</span><h3>Grupo Contax</h3><p>Atendimento ao cliente, comunicação e resolução de demandas.</p></article>
       </div>
-      <div class="projeto-card">
-        <h3>Site Institucional</h3>
-        <p>Desenvolvimento de site responsivo em HTML, CSS e JavaScript.</p>
-        <a href="https://github.com/seuusuario/seuprojeto" target="_blank">Ver Código</a>
+    </section>
+
+    <section id="competencias">
+      <p class="eyebrow">Conhecimentos</p>
+      <h2>Competências técnicas</h2>
+      <div class="tags"><span>Java</span><span>Swing</span><span>JDBC</span><span>JavaScript</span><span>HTML5</span><span>CSS3</span><span>MySQL</span><span>Active Directory</span><span>Windows</span><span>Git & GitHub</span><span>Suporte técnico</span><span>Gestão de incidentes</span></div>
+      <h3>Formação</h3>
+      <ul>
+        <li>Pós-graduação em Engenharia de Software — UNINOVE</li>
+        <li>Tecnologia em Análise e Desenvolvimento de Sistemas — UNINOVE</li>
+        <li>Técnico em Informática</li>
+      </ul>
+    </section>
+
+    <section id="projetos">
+      <p class="eyebrow">Código na prática</p>
+      <h2>Projetos em destaque</h2>
+      <div class="grid">
+        <article class="card"><span>Java · MySQL · JDBC</span><h3>Cadastro de Alunos</h3><p>Sistema desktop com operações de cadastro, consulta e atualização, padrão DAO e relatórios JasperReports.</p><a href="https://github.com/EvanilsonCarvalho/Cadastro-de-Alunos" target="_blank" rel="noreferrer">Ver código →</a></article>
+        <article class="card"><span>Java · Swing</span><h3>Calculadora Java</h3><p>Aplicação desktop com operações matemáticas, eventos e organização orientada a objetos.</p><a href="https://github.com/EvanilsonCarvalho/Calculadora" target="_blank" rel="noreferrer">Ver código →</a></article>
+        <article class="card"><span>JavaScript · Lógica</span><h3>Algoritmos com JavaScript</h3><p>Exercícios práticos de variáveis, operadores, estruturas de controle e funções.</p><a href="https://github.com/EvanilsonCarvalho/projeto_curso_algoritmo_js" target="_blank" rel="noreferrer">Ver código →</a></article>
       </div>
-      <div class="projeto-card">
-        <h3>API REST em Java</h3>
-        <p>Implementação de API com Spring Boot para integração de sistemas.</p>
-        <a href="https://github.com/seuusuario/api-rest" target="_blank">Ver Código</a>
-      </div>
-    </div>
-  </section>
+    </section>
 
-  <section id="contato">
-    <h2>Contato</h2>
-    <p>Email: evanilsoncarvalho@gmail.com</p>
-    <p>Telefone: (11) 95658-8168</p>
-    <div class="social-icons">
-      <a href="https://www.linkedin.com" target="_blank"><i class="fa-brands fa-linkedin"></i></a>
-      <a href="https://github.com" target="_blank"><i class="fa-brands fa-github"></i></a>
-    </div>
-  </section>
+    <section id="contato" class="contact">
+      <p class="eyebrow">Vamos conversar</p>
+      <h2>Contato</h2>
+      <p>Estou aberto a conexões profissionais e oportunidades em suporte técnico e desenvolvimento.</p>
+      <div class="actions"><a class="button primary" href="mailto:evanilsoncarvalho@gmail.com">Enviar e-mail</a><a class="button" href="https://github.com/EvanilsonCarvalho" target="_blank" rel="noreferrer">GitHub</a></div>
+    </section>
+  </main>
 
-  <footer>
-    &copy; 2025 Evanilson Carvalho Sousa
-  </footer>
-
+  <footer>© 2026 Evanilson Carvalho Sousa</footer>
 </body>
 </html>
