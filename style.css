@@ -4,9 +4,9 @@ html { scroll-behavior:smooth; }
 body { margin:0; font-family:Inter,Segoe UI,Arial,sans-serif; color:var(--text); background:radial-gradient(circle at top right,#123254 0,var(--bg) 42%); line-height:1.65; }
 a { color:inherit; }
 .hero, main, nav { width:min(1100px,calc(100% - 40px)); margin:auto; }
-.hero { min-height:70vh; display:grid; grid-template-columns:220px 1fr; gap:54px; align-items:center; padding:70px 0 40px; }
+.hero { min-height:70vh; display:grid; grid-template-columns:minmax(0,1fr); justify-items:center; text-align:center; gap:24px; padding:44px 0 40px; }
 .hero img { width:220px; height:220px; object-fit:cover; border-radius:28px; border:1px solid var(--line); box-shadow:0 24px 60px #0008; }
-h1 { margin:.15em 0; max-width:780px; font-size:clamp(2.7rem,7vw,5.8rem); line-height:.98; letter-spacing:-.055em; }
+h1 { margin:.15em auto; text-wrap:balance; font-size:clamp(2rem,6.5vw,5rem); line-height:.98; letter-spacing:-.055em; }
 h2 { margin:.2em 0 .7em; font-size:clamp(2rem,4vw,3.3rem); line-height:1.08; letter-spacing:-.035em; }
 h3 { margin:.35em 0; }
 .eyebrow { color:var(--accent); font-size:.78rem; font-weight:800; letter-spacing:.16em; text-transform:uppercase; }
@@ -29,12 +29,12 @@ section > p:not(.eyebrow) { max-width:780px; color:var(--muted); font-size:1.08r
 .card a { margin-top:auto; padding-top:18px; color:var(--accent); font-weight:800; text-decoration:none; }
 .contact { text-align:center; }
 .contact > p { margin-left:auto; margin-right:auto; }
-.contact .actions { justify-content:center; }
+.hero .actions, .contact .actions { justify-content:center; }
 footer { padding:36px 20px; color:var(--muted); text-align:center; }
 @media (max-width:760px) { .hero { min-height:auto; grid-template-columns:1fr; gap:26px; padding-top:50px; } .hero img { width:150px; height:150px; } .grid { grid-template-columns:1fr; } nav { border-radius:22px; gap:14px; } section { padding:72px 0; } }
 
 .perfil { width:fit-content; }
-.perfil img { object-position:50% 16%; vertical-align:middle; }
+.perfil img { object-position:center 18%; vertical-align:middle; }
 .controles:not([hidden]) { display:flex; align-items:center; justify-content:space-between; margin-top:12px; font-size:14px; color:var(--muted); }
 .controles button { width:44px; height:44px; border-radius:50%; background:var(--surface); color:var(--accent); border:1px solid var(--line); font-size:26px; cursor:pointer; }
 .controles button:is(:hover,:focus-visible) { border-color:var(--accent); }
