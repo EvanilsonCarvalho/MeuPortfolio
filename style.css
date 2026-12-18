@@ -32,3 +32,9 @@ section > p:not(.eyebrow) { max-width:780px; color:var(--muted); font-size:1.08r
 .contact .actions { justify-content:center; }
 footer { padding:36px 20px; color:var(--muted); text-align:center; }
 @media (max-width:760px) { .hero { min-height:auto; grid-template-columns:1fr; gap:26px; padding-top:50px; } .hero img { width:150px; height:150px; } .grid { grid-template-columns:1fr; } nav { border-radius:22px; gap:14px; } section { padding:72px 0; } }
+
+.perfil { width:fit-content; }
+.perfil img { object-position:50% 16%; vertical-align:middle; }
+.controles:not([hidden]) { display:flex; align-items:center; justify-content:space-between; margin-top:12px; font-size:14px; color:var(--muted); }
+.controles button { width:44px; height:44px; border-radius:50%; background:var(--surface); color:var(--accent); border:1px solid var(--line); font-size:26px; cursor:pointer; }
+.controles button:is(:hover,:focus-visible) { border-color:var(--accent); }

@@ -9,7 +9,16 @@
 </head>
 <body>
   <header class="hero">
-    <img src="img/Eu.jpeg" alt="Foto de Evanilson Carvalho Sousa">
+    <div class="perfil" role="group" aria-label="Fotos de Evanilson">
+      <img src="perfil.jpeg" alt="Evanilson Carvalho Sousa de terno e óculos">
+      <!-- Para adicionar fotos, envie o arquivo à raiz do site e copie a linha abaixo sem os sinais de comentário. -->
+      <!-- <img hidden src="foto2.jpeg" alt="Descrição da nova foto"> -->
+      <div class="controles" hidden>
+        <button type="button" aria-label="Foto anterior">‹</button>
+        <span aria-live="polite" aria-atomic="true"></span>
+        <button type="button" aria-label="Próxima foto">›</button>
+      </div>
+    </div>
     <div>
       <p class="eyebrow">Analista de Suporte Técnico · Desenvolvedor de Sistemas</p>
       <h1>Evanilson Carvalho Sousa</h1>
@@ -77,5 +86,35 @@
   </main>
 
   <footer>© 2026 Evanilson Carvalho Sousa</footer>
+  <script>
+    const perfil = document.querySelector('.perfil');
+    const fotos = [...perfil.querySelectorAll('img')];
+    if (fotos.length > 1) {
+      const controles = perfil.querySelector('.controles');
+      const [anterior, proxima] = controles.querySelectorAll('button');
+      let atual = 0;
+      function mudar(passo) {
+        fotos[atual].hidden = true;
+        atual = (atual + passo + fotos.length) % fotos.length;
+        fotos[atual].hidden = false;
+        controles.querySelector('span').textContent = (atual + 1) + ' de ' + fotos.length;
+      }
+      controles.hidden = false;
+      mudar(0);
+      anterior.onclick = () => mudar(-1);
+      proxima.onclick = () => mudar(1);
+      perfil.onkeydown = e => {
+        if (e.key === 'ArrowLeft') mudar(-1);
+        if (e.key === 'ArrowRight') mudar(1);
+      };
+      let inicio;
+      perfil.ontouchstart = e => inicio = e.touches[0];
+      perfil.ontouchend = e => {
+        const fim = e.changedTouches[0];
+        const dx = fim.clientX - inicio.clientX;
+        if (Math.abs(dx) > Math.max(40, Math.abs(fim.clientY - inicio.clientY))) mudar(dx < 0 ? 1 : -1);
+      };
+    }
+  </script>
 </body>
 </html>
