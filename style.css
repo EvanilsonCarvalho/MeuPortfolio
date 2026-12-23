@@ -38,3 +38,9 @@ footer { padding:36px 20px; color:var(--muted); text-align:center; }
 .controles:not([hidden]) { display:flex; align-items:center; justify-content:space-between; margin-top:12px; font-size:14px; color:var(--muted); }
 .controles button { width:44px; height:44px; border-radius:50%; background:var(--surface); color:var(--accent); border:1px solid var(--line); font-size:26px; cursor:pointer; }
 .controles button:is(:hover,:focus-visible) { border-color:var(--accent); }
+.card.ecs { display:grid; grid-template-columns:minmax(0,1.45fr) minmax(0,1fr); align-items:center; gap:28px; margin-bottom:18px; }
+.ecs img { display:block; width:100%; height:auto; border-radius:10px; }
+.ecs-links { display:flex; flex-wrap:wrap; gap:8px 24px; }
+.ecs-links a { padding-top:0; }
+.ecs-links a:is(:hover,:focus-visible) { text-decoration:underline; }
+@media (max-width:760px) { .card.ecs { grid-template-columns:1fr; gap:20px; } }
